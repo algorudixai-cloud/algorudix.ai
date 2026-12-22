@@ -414,6 +414,9 @@ main:focus { outline: none; }
 .case__media .window__bar { height: 36px; }
 .case__media .window__bar i { width: 9px; height: 9px; }
 .case__shot { height: clamp(270px, 26vw, 330px); overflow: hidden; -webkit-mask: linear-gradient(#000 72%, transparent); mask: linear-gradient(#000 72%, transparent); }
+/* a real screenshot keeps its shape, so it is never cut off at the sides on phones */
+.case__shot:has(> .photo) { height: auto; aspect-ratio: 8 / 5; }
+.case__shot > .photo { object-position: top; }
 .case__body { display: flex; flex-direction: column; gap: 12px; padding: 26px 30px 30px; flex: 1; }
 .case__body > p { font-size: 16.5px; }
 .case__metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 6px 0 4px; }

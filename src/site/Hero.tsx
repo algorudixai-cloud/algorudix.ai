@@ -8,11 +8,12 @@ import { Counter, Dots, Rotator } from './motion';
 /** The rotating words live in the hero's "More text": one per line (or separated by |). */
 export const heroWords = (body: string) => body.split(/\n|\|/).map((w) => w.trim()).filter(Boolean);
 
-/** The figures under the hero: the highlights, plus the support promise when it starts with a figure. */
+/** The figures under the hero: the highlights, plus the support promise when it starts with a figure.
+ *  With no highlights shown the row is left out, rather than showing the promise alone. */
 function stats() {
   const list = site.highlights.map((h) => ({ value: h.value, label: h.label }));
   const m = site.settings.support_note.match(/^(\S*\d\S*)\s+(.+)$/);
-  if (m) list.push({ value: m[1], label: m[2].charAt(0).toUpperCase() + m[2].slice(1) });
+  if (m && list.length) list.push({ value: m[1], label: m[2].charAt(0).toUpperCase() + m[2].slice(1) });
   return list.slice(0, 4);
 }
 

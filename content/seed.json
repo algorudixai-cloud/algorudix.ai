@@ -22,8 +22,8 @@
         "support_note": "24/7 priority support for live systems",
         "linkedin": "",
         "x": "",
-        "github": "",
-        "instagram": "",
+        "github": "https://github.com/algorudixai-cloud",
+        "instagram": "https://www.instagram.com/algorudix.ai/",
         "facebook": "",
         "seo_title": "Algorudix.ai | AI automation, data and software from Bengaluru",
         "seo_description": "A Bengaluru team of business analysts and engineers. We study how your business runs, then build the AI automation, dashboards and custom software that take repeated work off your people.",
@@ -110,7 +110,7 @@
         "visible": true,
         "nav_label": "Work",
         "heading": "Selected work",
-        "intro": "Four projects, from an AI assistant to a business management platform. Choose one to read how it was done.",
+        "intro": "Four projects we have built, from a published Chrome extension to a cloud data lake. Choose one to read how it was done.",
         "body": "",
         "cta_label": "",
         "images": []
@@ -606,9 +606,130 @@
     ],
     "case_studies": [
       {
-        "id": "ai-business-assistant",
+        "id": "bulkpromptqueue-ai",
         "sort": 10,
         "visible": true,
+        "title": "BulkPromptQueue AI",
+        "tagline": "A Chrome extension that runs a whole list of AI prompts in order",
+        "industry": "AI tools",
+        "disciplines": "Browser extension",
+        "description": "Our own Chrome extension for running prompts in a queue on AI sites, published on the Chrome Web Store.",
+        "challenge": "Running a long list of prompts on an AI site means pasting them one at a time, waiting for each answer and saving the results by hand.",
+        "solution": "A side panel in Chrome where you paste prompts or import them from a file, connect a supported AI site and start the queue. The extension sends each prompt in turn, follows its progress and pauses when a reply cannot be confirmed. Prompts and history stay in the user’s own browser and go only to the AI service they connect.",
+        "results": [
+          "Live on the Chrome Web Store",
+          "Prompts imported from TXT or CSV, responses and logs exported",
+          "No publisher server: queues are stored on the user’s device"
+        ],
+        "metrics": [],
+        "technologies": [
+          "JavaScript",
+          "Chrome Manifest V3",
+          "Node.js",
+          "Python",
+          "Playwright"
+        ],
+        "figure": "image",
+        "image": "media/work/bulkpromptqueue-ai.jpg",
+        "image_alt": "The BulkPromptQueue AI panel with three prompts entered, a file import box and a Start queue button."
+      },
+      {
+        "id": "synthetic-data-generator",
+        "sort": 20,
+        "visible": true,
+        "title": "AI synthetic data generator",
+        "tagline": "Realistic test data, generated from your own database schema",
+        "industry": "Data & AI",
+        "disciplines": "Azure OpenAI, web application",
+        "description": "An Azure application that reads a database schema and generates realistic synthetic datasets for it.",
+        "challenge": "Teams need realistic data to build and test with, but copying real customer records into test systems puts private information at risk.",
+        "solution": "Users sign in, upload a schema and let Azure OpenAI work out how the tables relate. The application then generates matching synthetic data as a background job and prepares the files for download.",
+        "results": [
+          "Built and deployed on Azure, with Microsoft sign-in",
+          "Table relationships analysed by AI",
+          "Datasets exported as CSV, Excel or ZIP"
+        ],
+        "metrics": [],
+        "technologies": [
+          "Azure OpenAI",
+          "GPT-4o",
+          "Python",
+          "Flask",
+          "React",
+          "Vite",
+          "Azure Blob Storage"
+        ],
+        "figure": "image",
+        "image": "media/work/synthetic-data-generator.jpg",
+        "image_alt": "The sign-in screen of the AI Synthetic Data Generator, with a Sign in with Microsoft button."
+      },
+      {
+        "id": "aws-data-lake",
+        "sort": 30,
+        "visible": true,
+        "title": "Automated AWS data lake",
+        "tagline": "Raw files in, clean reporting tables out, with no manual steps",
+        "industry": "Data engineering",
+        "disciplines": "AWS, Snowflake",
+        "description": "An automated data lake on AWS that moves data through raw, cleaned and reporting-ready layers.",
+        "challenge": "Raw datasets have to be cleaned, checked and reshaped before anyone can report on them, and doing that by hand is slow and easy to get wrong.",
+        "solution": "A bronze, silver and gold (medallion) architecture on AWS. Terraform sets up the infrastructure, AWS Glue and Python move and transform the data into Snowflake, and Streamlit dashboards sit on top. Data is validated at every layer.",
+        "results": [
+          "Pipeline run time cut by 25%",
+          "Data validated at every layer",
+          "AWS infrastructure defined as code with Terraform"
+        ],
+        "metrics": [
+          {
+            "label": "Shorter pipeline run time",
+            "value": "25%"
+          }
+        ],
+        "technologies": [
+          "AWS Glue",
+          "AWS Lambda",
+          "Amazon S3",
+          "Terraform",
+          "Snowflake",
+          "Python",
+          "Streamlit"
+        ],
+        "figure": "image",
+        "image": "media/work/aws-data-lake.jpg",
+        "image_alt": "Diagram of the data lake: bronze for raw ingestion, silver for cleaned and conformed data, gold for curated reporting."
+      },
+      {
+        "id": "ethereum-fraud-detection",
+        "sort": 40,
+        "visible": true,
+        "title": "Ethereum fraud detection",
+        "tagline": "Machine learning that scores blockchain transactions for fraud",
+        "industry": "Blockchain",
+        "disciplines": "Machine learning, data pipeline",
+        "description": "A fraud detection system for Ethereum with scheduled analysis, real-time alerts and a monitoring dashboard.",
+        "challenge": "Spotting fraud on a blockchain takes two views at once: the full transaction history to learn from, and live transactions to act on.",
+        "solution": "Two modes in one system. Scheduled batches load transactions into PostgreSQL for historical analysis, and a live stream scores new ones as they arrive. A Random Forest model and anomaly detection rate the risk, and a React dashboard shows the results.",
+        "results": [
+          "Batch and real-time detection in one system",
+          "Known patterns and unusual behaviour both scored",
+          "Live monitoring dashboard"
+        ],
+        "metrics": [],
+        "technologies": [
+          "Python",
+          "Web3.py",
+          "PostgreSQL",
+          "Random Forest",
+          "React"
+        ],
+        "figure": "image",
+        "image": "media/work/fraud-detection.jpg",
+        "image_alt": "The Blockchain Fraud Detection app, offering scheduled batch processing or real-time stream processing."
+      },
+      {
+        "id": "ai-business-assistant",
+        "sort": 100,
+        "visible": false,
         "title": "AI business assistant",
         "tagline": "An assistant that handles customer questions and internal requests",
         "industry": "Enterprise services & SaaS",
@@ -648,8 +769,8 @@
       },
       {
         "id": "retail-analytics-dashboard",
-        "sort": 20,
-        "visible": true,
+        "sort": 110,
+        "visible": false,
         "title": "Retail analytics dashboard",
         "tagline": "One view of sales and stock for a multi-store retail chain",
         "industry": "Retail & e-commerce",
@@ -689,8 +810,8 @@
       },
       {
         "id": "automated-data-pipeline",
-        "sort": 30,
-        "visible": true,
+        "sort": 120,
+        "visible": false,
         "title": "Automated data pipeline",
         "tagline": "A pipeline that moves more than 10 million events a day",
         "industry": "Fintech & banking",
@@ -730,8 +851,8 @@
       },
       {
         "id": "business-management-app",
-        "sort": 40,
-        "visible": true,
+        "sort": 130,
+        "visible": false,
         "title": "Business management application",
         "tagline": "One platform for jobs, drivers, invoices and customers",
         "industry": "Logistics & supply chain",
@@ -794,7 +915,7 @@
             "value": "Data pipeline"
           }
         ],
-        "impact": "+38% inventory efficiency"
+        "impact": ""
       },
       {
         "id": "healthcare",
@@ -817,7 +938,7 @@
             "value": "Automation"
           }
         ],
-        "impact": "65% less time on admin work"
+        "impact": ""
       },
       {
         "id": "finance",
@@ -840,7 +961,7 @@
             "value": "Data pipeline"
           }
         ],
-        "impact": "99.8% reconciliation accuracy"
+        "impact": ""
       },
       {
         "id": "manufacturing",
@@ -863,7 +984,7 @@
             "value": "AI model"
           }
         ],
-        "impact": "−42% unplanned downtime"
+        "impact": ""
       },
       {
         "id": "startups",
@@ -886,7 +1007,7 @@
             "value": "Cloud"
           }
         ],
-        "impact": "4x faster launch"
+        "impact": ""
       },
       {
         "id": "education",
@@ -909,7 +1030,7 @@
             "value": "Dashboard"
           }
         ],
-        "impact": "+50% student engagement"
+        "impact": ""
       },
       {
         "id": "logistics",
@@ -932,7 +1053,7 @@
             "value": "Dashboard"
           }
         ],
-        "impact": "−22% fleet operating cost"
+        "impact": ""
       }
     ],
     "technologies": [
@@ -1109,21 +1230,21 @@
       {
         "id": "model-accuracy",
         "sort": 10,
-        "visible": true,
+        "visible": false,
         "value": "99.4%",
         "label": "Model accuracy"
       },
       {
         "id": "solutions-deployed",
         "sort": 20,
-        "visible": true,
+        "visible": false,
         "value": "150+",
         "label": "Solutions deployed"
       },
       {
         "id": "client-roi",
         "sort": 30,
-        "visible": true,
+        "visible": false,
         "value": "3.8x",
         "label": "Average client ROI"
       }
@@ -1238,70 +1359,59 @@
     ],
     "dev_hub_items": [
       {
-        "id": "dev-1",
+        "id": "bulkpromptqueue-store",
         "sort": 10,
         "visible": true,
-        "title": "Algorudix AI Agent Studio",
-        "description": "A playground for orchestrating several AI agents: prompt evaluation, RAG pipeline benchmarks and vector index testing.",
-        "url": "https://github.com/algorudix/ai-agent-studio",
+        "title": "BulkPromptQueue AI",
+        "description": "Our Chrome extension that runs a list of AI prompts in order. Install it from the Chrome Web Store.",
+        "url": "https://chromewebstore.google.com/detail/bulkpromptqueue-ai/ghflheicilkbiifaidnfcpiijdmgfekd",
         "category": "Projects",
-        "badge": "Production",
-        "updated": "2026-03-10"
+        "badge": "Live",
+        "updated": ""
       },
       {
-        "id": "dev-2",
+        "id": "bulkpromptqueue-site",
         "sort": 20,
         "visible": true,
-        "title": "Databricks & Domo sync connectors",
-        "description": "Two-way streaming connectors and dbt transformations between Delta lakehouses and BI dashboards.",
-        "url": "https://docs.algorudixai.com/connectors",
-        "category": "Tools",
-        "badge": "Integration",
-        "updated": "2026-03-12"
+        "title": "BulkPromptQueue AI website",
+        "description": "What the extension does and how to use it.",
+        "url": "https://bulkpromptqueue-ai-316.epiccherry16.chatgpt.site/",
+        "category": "Websites",
+        "badge": "Live",
+        "updated": ""
       },
       {
-        "id": "dev-3",
+        "id": "bulkpromptqueue-source",
         "sort": 30,
         "visible": true,
-        "title": "Algorudix cloud console",
-        "description": "Internal developer portal for monitoring services, API errors and cloud costs.",
-        "url": "https://console.algorudixai.com",
-        "category": "Websites",
-        "badge": "Live portal",
-        "updated": "2026-03-14"
+        "title": "BulkPromptQueue AI source code",
+        "description": "The extension’s code, tests and documentation on GitHub, available to read.",
+        "url": "https://github.com/algorudixai-cloud/promptqueue-ai",
+        "category": "Projects",
+        "badge": "Source available",
+        "updated": "2026-11-29"
       },
       {
-        "id": "dev-4",
+        "id": "bulkpromptqueue-manual",
         "sort": 40,
         "visible": true,
-        "title": "Full-stack SaaS starter",
-        "description": "A Next.js, TypeScript and Tailwind CSS starter with role-based access and Stripe billing.",
-        "url": "https://github.com/algorudix/enterprise-saas-starter",
+        "title": "BulkPromptQueue AI user manual",
+        "description": "A PDF guide to connecting an AI site and running a queue, written for version 3.1.6.",
+        "url": "https://github.com/algorudixai-cloud/promptqueue-ai/blob/main/docs/BulkPromptQueue-AI-User-Manual-3.1.6.pdf",
         "category": "Resources",
-        "badge": "Open source",
-        "updated": "2026-03-15"
+        "badge": "Guide",
+        "updated": ""
       },
       {
-        "id": "dev-5",
+        "id": "bulkpromptqueue-privacy",
         "sort": 50,
         "visible": true,
-        "title": "Vector search benchmark",
-        "description": "An open test harness comparing Pinecone, Qdrant, Milvus and pgvector on more than 10 million embeddings.",
-        "url": "https://benchmarks.algorudixai.com",
-        "category": "Tools",
-        "badge": "Benchmark",
-        "updated": "2026-03-18"
-      },
-      {
-        "id": "dev-6",
-        "sort": 60,
-        "visible": true,
-        "title": "Developer documentation and API",
-        "description": "Guides, OpenAPI specifications, SDK references and quick-start tutorials.",
-        "url": "https://developers.algorudixai.com",
-        "category": "Websites",
-        "badge": "Docs",
-        "updated": "2026-03-19"
+        "title": "BulkPromptQueue AI privacy policy",
+        "description": "What the extension stores, where your prompts go and the choices you have.",
+        "url": "https://algorudixai-cloud.github.io/flow-batch-studio-privacy/",
+        "category": "Resources",
+        "badge": "Policy",
+        "updated": "2026-11-29"
       }
     ],
     "policies": [
