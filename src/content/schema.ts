@@ -140,9 +140,10 @@ export const TABLES: Record<TableName, TableDef> = {
       { key: 'results', label: 'Results', type: 'list' },
       { key: 'metrics', label: 'Key numbers', type: 'pairs' },
       { key: 'technologies', label: 'Technologies', type: 'list' },
-      { key: 'figure', label: 'Figure', type: 'select', options: ['assistant', 'dashboard', 'pipeline', 'app', 'image'], help: 'Which interface picture to show, or "image" to use the picture below.' },
+      { key: 'figure', label: 'Figure', type: 'select', options: ['none', 'queue', 'schema', 'layers', 'modes', 'image'], help: 'Which diagram to show on the card, or "image" to use the picture below.' },
       { key: 'image', label: 'Picture', type: 'image' },
       { key: 'image_alt', label: 'Picture description', type: 'text' },
+      { key: 'url', label: 'Live link', type: 'url', help: 'Shown as “See it live”. Leave empty to hide it.' },
     ],
   },
   industries: {

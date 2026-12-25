@@ -1,16 +1,12 @@
-import { useId, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react';
+import { useId, useRef, useState, type KeyboardEvent } from 'react';
 import { section, site } from '../content';
-import { Arrow, Icon, type IconName } from './icons';
-import { Window } from './mockups';
 import { Rise } from './Rise';
-
-const TASK_ICONS: IconName[] = ['invoice', 'report', 'chat', 'sync', 'boxes', 'bell'];
 
 /** The live explainer: pick a repeated task and see how it runs once automated. */
 export function Tasks({ onAsk }: { onAsk: (taskName: string) => void }) {
   const s = section('tasks');
   const tasks = site.tasks;
-  const [active, setActive] = useState(0);
+  const [active, setActive] = useState(tasks.length > 1 ? 1 : 0); // the hero already shows the first one
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const base = useId();
   if (!tasks.length) return null;
@@ -28,60 +24,38 @@ export function Tasks({ onAsk }: { onAsk: (taskName: string) => void }) {
   };
 
   return (
-    <section id="tasks" className="section" aria-labelledby="tasks-title">
+    <section id="tasks" className="section section--soft" aria-labelledby="tasks-title">
       <div className="wrap">
         <div className="head">
           <Rise id="tasks-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
-        <div className="tasks">
+        <div className="cols tasks">
           <div className="tasks__tabs" role="tablist" aria-label="Tasks" aria-orientation="vertical" data-reveal>
             {tasks.map((t, i) => (
-              <button
-                key={t.id}
-                ref={(el) => { tabs.current[i] = el; }}
-                id={`${base}-tab-${i}`}
-                type="button"
-                role="tab"
-                className="task-tab"
-                aria-selected={i === active}
-                aria-controls={`${base}-panel`}
-                tabIndex={i === active ? 0 : -1}
-                onClick={() => setActive(i)}
-                onKeyDown={(e) => onKey(e, i)}
-              >
-                <span className="task-tab__icon"><Icon name={TASK_ICONS[i % TASK_ICONS.length]} /></span>
+              <button key={t.id} ref={(el) => { tabs.current[i] = el; }} id={`${base}-tab-${i}`} type="button" role="tab" className="task-tab"
+                aria-selected={i === active} aria-controls={`${base}-panel`} tabIndex={i === active ? 0 : -1}
+                onClick={() => setActive(i)} onKeyDown={(e) => onKey(e, i)}>
                 {t.name}
               </button>
             ))}
           </div>
-          <div data-reveal style={{ ['--i' as string]: 1 } as CSSProperties}>
-            <Window url={`automations / ${task.name.toLowerCase()}`}>
-              <div key={task.id} id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${active}`} className="tasks__body">
-                <div className="compare">
-                  <div className="compare__col">
-                    <p className="compare__tag"><Icon name="clock" /> Today</p>
-                    <p className="compare__today">{task.today}</p>
-                  </div>
-                  <div className="compare__col compare__col--after">
-                    <p className="compare__tag"><Icon name="sparkles" /> Once automated</p>
-                    <ol className="fsteps">
-                      {task.steps.map((st, i) => (
-                        <li key={i} className={`fstep fstep--${st.who}`} style={{ ['--i' as string]: i } as CSSProperties}>
-                          <span className="fstep__who">{st.who === 'ai' ? 'AI' : 'Your team'}</span>
-                          <span>{st.text}</span>
-                        </li>
-                      ))}
-                    </ol>
-                  </div>
-                </div>
-                {task.result && <p className="result"><Icon name="check" />{task.result}</p>}
-                <div className="tasks__foot">
-                  {task.built_with && <p className="small muted">Built with: {task.built_with}</p>}
-                  <button type="button" className="btn btn--primary btn--sm" onClick={() => onAsk(task.name)}>{s.cta_label || 'Ask us about this task'}<Arrow /></button>
-                </div>
+          <div id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${active}`} className="run" data-reveal>
+            <div key={task.id} className="run__in">
+              <h3 className="h3">Today</h3>
+              <p>{task.today}</p>
+              <h3 className="h3">Once automated</h3>
+              <ol className="steps">
+                {task.steps.map((st, i) => (
+                  <li key={i} className={`step step--${st.who}`}><b>{st.who === 'ai' ? 'AI' : 'Your team'}</b><span>{st.text}</span></li>
+                ))}
+              </ol>
+              {task.result && <p className="run__result">{task.result}</p>}
+              <div className="run__foot">
+                <button type="button" className="btn" onClick={() => onAsk(task.name)}>{s.cta_label || 'Ask us about this task'}</button>
+                {task.built_with && <p className="small">Built with {task.built_with.charAt(0).toLowerCase() + task.built_with.slice(1)}</p>}
               </div>
-            </Window>
+            </div>
           </div>
         </div>
       </div>

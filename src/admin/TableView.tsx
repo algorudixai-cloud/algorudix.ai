@@ -7,16 +7,16 @@ import { blankRow, renumber, sorted } from './store';
 /** What each generic section field does in each section of the current design. */
 const SECTION_HELP: Record<string, Record<string, string>> = {
   hero: {
-    heading: 'Shown before the rotating words, e.g. “AI automation for”.',
+    heading: 'The headline. Keep it under about 32 characters so it fits on two lines.',
     intro: 'The sentence under the headline.',
-    body: 'The rotating words after the heading, one per line.',
+    body: 'The small line under the live invoice demo.',
     cta_label: 'The main button (also used in the menu bar).',
   },
-  intro: { body: 'The flow map: your systems, comma separated, then a | and what comes out. Example: Email, Spreadsheets, CRM | Dashboards, Reports, Alerts' },
-  services: { body: 'A short line under the service cards.', cta_label: 'The button under the cards.' },
-  tools: { intro: 'Shown on the gradient band beside the moving tiles. The tiles themselves are under “Tools we use”.', cta_label: 'The button on the band.' },
+  intro: { body: 'Two lists: what clients already have, comma separated, then a | and what they get. Example: Email, Spreadsheets, CRM | Dashboards, Reports, Alerts' },
+  services: { body: 'A short line under the list of services.', cta_label: 'The button under the list.' },
+  tools: { intro: 'The text above the lists. The tools themselves are under “Tools we use”.', cta_label: 'The link under the text.' },
   tasks: { cta_label: 'The button under the explainer.' },
-  industries: { cta_label: 'The button in the industry panel.' },
+  industries: { cta_label: 'The link in the last block.' },
   about: { cta_label: 'The button under the paragraph.' },
   contact: { body: 'The thank-you message after someone sends the form.', cta_label: 'The send button.' },
   footer: { heading: 'Title of the contact column.', body: 'Text after “© year Algorudix.ai.”' },

@@ -1,46 +1,32 @@
-import { useId, useState } from 'react';
-import { section, site, telHref } from '../content';
-import { Arrow } from './icons';
+import { section, site, type Faq as Item } from '../content';
 import { Rise } from './Rise';
 
-/** Questions as an accordion, with a way to ask your own beside it. */
+const Column = ({ items }: { items: Item[] }) => (
+  <div className="faqs__col">
+    {items.map((f) => (
+      <details key={f.id} className="faq">
+        <summary><h3 className="faq__q">{f.question}</h3><span className="faq__sign" aria-hidden="true" /></summary>
+        <p>{f.answer}</p>
+      </details>
+    ))}
+  </div>
+);
+
+/** Questions in two even columns; an answer opens under its question. */
 export function Faq({ onBook }: { onBook: () => void }) {
   const s = section('faq');
-  const [open, setOpen] = useState(0);
-  const base = useId();
-  if (!site.faqs.length) return null;
-  const phone = site.settings.phones[0];
+  const list = site.faqs;
+  if (!list.length) return null;
+  const half = Math.ceil(list.length / 2);
   return (
     <section id="faq" className="section section--soft" aria-labelledby="faq-title">
-      <div className="wrap faq">
-        <div className="faq__aside">
+      <div className="wrap">
+        <div className="head">
           <Rise id="faq-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
-          <div className="card faq__help" data-reveal>
-            <b>Your question is not here?</b>
-            <a href={`mailto:${site.settings.email}`}>{site.settings.email}</a>
-            {phone && <a href={telHref(phone)}>{phone}</a>}
-            <div><button type="button" className="btn btn--primary btn--sm" onClick={onBook}>Book a free consultation<Arrow /></button></div>
-          </div>
         </div>
-        <div>
-          {site.faqs.map((f, i) => {
-            const isOpen = open === i;
-            return (
-              <div key={f.id} className={`qa${isOpen ? ' is-open' : ''}`}>
-                <h3 style={{ margin: 0, fontSize: 'inherit' }}>
-                  <button type="button" id={`${base}-q${i}`} className="qa__q" aria-expanded={isOpen} aria-controls={`${base}-a${i}`}
-                    onClick={() => setOpen(isOpen ? -1 : i)}>
-                    {f.question}<span className="qa__sign" aria-hidden="true" />
-                  </button>
-                </h3>
-                <div id={`${base}-a${i}`} className="qa__a" role="region" aria-labelledby={`${base}-q${i}`} inert={!isOpen}>
-                  <div><p>{f.answer}</p></div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
+        <div className="faqs" data-reveal><Column items={list.slice(0, half)} /><Column items={list.slice(half)} /></div>
+        <button type="button" className="btn after-btn" data-reveal onClick={onBook}>Ask your own question</button>
       </div>
     </section>
   );

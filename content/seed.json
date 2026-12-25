@@ -22,8 +22,8 @@
         "support_note": "24/7 priority support for live systems",
         "linkedin": "",
         "x": "",
-        "github": "",
-        "instagram": "",
+        "github": "https://github.com/algorudixai-cloud",
+        "instagram": "https://www.instagram.com/algorudix.ai/",
         "facebook": "",
         "seo_title": "Algorudix.ai | AI automation, data and software from Bengaluru",
         "seo_description": "A Bengaluru team of business analysts and engineers. We study how your business runs, then build the AI automation, dashboards and custom software that take repeated work off your people.",
@@ -43,103 +43,103 @@
         "sort": 10,
         "visible": true,
         "nav_label": "",
-        "heading": "AI automation for",
-        "intro": "Algorudix is a Bengaluru team of business analysts and engineers. We study how your business runs, then build the AI automation, dashboards and software that take repeated work off your people.",
-        "body": "invoice matching\nweekly reports\ncustomer support\ndata entry\nstock planning",
+        "heading": "Automate the work you repeat",
+        "intro": "AI automation, dashboards and software, built around the way your business already works.",
+        "body": "Sample data. Change any amount to match it again.",
         "cta_label": "Book a free consultation",
         "images": []
       },
       {
-        "id": "intro",
+        "id": "work",
         "sort": 20,
+        "visible": true,
+        "nav_label": "Work",
+        "heading": "Selected work",
+        "intro": "Four projects we have built.",
+        "body": "",
+        "cta_label": "",
+        "images": []
+      },
+      {
+        "id": "intro",
+        "sort": 30,
         "visible": true,
         "nav_label": "",
         "heading": "We start with how you work",
-        "intro": "Most businesses already know which work eats their week: copying data between systems, building the same report every Monday, answering the same questions. Our business analysts sit with your team and map that work as it really happens. Then our engineers automate the parts a machine should do, and leave the decisions with your people.",
+        "intro": "We map the work, automate the routine and leave the decisions with your people.",
         "body": "Email, Spreadsheets, Accounting, CRM, ERP | Dashboards, Reports, Alerts, Apps",
         "cta_label": "",
         "images": []
       },
       {
         "id": "tasks",
-        "sort": 30,
+        "sort": 40,
         "visible": true,
         "nav_label": "",
         "heading": "Pick a task your team repeats",
-        "intro": "See how we would automate it: what the AI does, what a person still checks, and what you get at the end.",
+        "intro": "See what the AI does and what your team still checks.",
         "body": "",
         "cta_label": "Ask us about your task",
         "images": []
       },
       {
         "id": "services",
-        "sort": 40,
+        "sort": 50,
         "visible": true,
         "nav_label": "Services",
         "heading": "What we build",
-        "intro": "We build AI assistants that answer from your own documents, dashboards that put every number in one place, data pipelines that keep your systems in step, and the custom software that ties it all together.",
-        "body": "Six services, one team. Every project starts with a free consultation.",
+        "intro": "Six services, one team.",
+        "body": "Every project starts with a free consultation.",
         "cta_label": "Book a free consultation",
         "images": []
       },
       {
         "id": "tools",
-        "sort": 45,
+        "sort": 60,
         "visible": true,
         "nav_label": "",
         "heading": "Works with the tools you already use",
-        "intro": "We build on the platforms your team already knows, from Power BI and Python to Azure, AWS and the leading AI models, so nothing has to be replaced to get started.",
+        "intro": "Nothing has to be replaced to get started.",
         "body": "",
         "cta_label": "Talk to our team",
         "images": []
       },
       {
         "id": "process",
-        "sort": 50,
+        "sort": 70,
         "visible": true,
         "nav_label": "How we work",
         "heading": "How a project runs",
-        "intro": "Five stages, about ten weeks from the first call to a live system. You see working software at a demo every two weeks.",
-        "body": "",
-        "cta_label": "",
-        "images": []
-      },
-      {
-        "id": "work",
-        "sort": 60,
-        "visible": true,
-        "nav_label": "Work",
-        "heading": "Selected work",
-        "intro": "Four projects, from an AI assistant to a business management platform. Choose one to read how it was done.",
+        "intro": "About ten weeks from first call to live system, with a demo every two weeks.",
         "body": "",
         "cta_label": "",
         "images": []
       },
       {
         "id": "industries",
-        "sort": 70,
+        "sort": 80,
         "visible": true,
         "nav_label": "",
         "heading": "Industries we work in",
-        "intro": "The details change from one industry to the next. The problems rarely do: repeated tasks, scattered data and reports that arrive too late.",
+        "intro": "Different industries, the same repeated tasks.",
         "body": "",
         "cta_label": "Book a free consultation",
         "images": []
       },
       {
         "id": "about",
-        "sort": 80,
+        "sort": 90,
         "visible": true,
         "nav_label": "About",
         "heading": "Who we are",
-        "intro": "Algorudix is a team of business analysts and engineers in Bengaluru. Analysts and engineers work side by side on every project, from the first workshop to the day it goes live, so what we build fits how your business really works. You own everything we make for you: the code, the models and the data.",
+        "intro": "Business analysts and engineers, side by side on every project. You own everything we make for you.",
         "body": "",
         "cta_label": "Talk to the team",
         "images": []
       },
       {
         "id": "faq",
-        "sort": 90,
+        "sort": 100,
         "visible": true,
         "nav_label": "",
         "heading": "Questions",
@@ -150,18 +150,18 @@
       },
       {
         "id": "contact",
-        "sort": 100,
+        "sort": 110,
         "visible": true,
         "nav_label": "",
         "heading": "Tell us what to automate",
-        "intro": "Describe the work and the systems involved. We will come back with a short plan for how we would automate it.",
+        "intro": "Describe the work. We will come back with a short plan.",
         "body": "Thank you. Your enquiry has reached us and we will be in touch soon.",
         "cta_label": "Send enquiry",
         "images": []
       },
       {
         "id": "footer",
-        "sort": 110,
+        "sort": 120,
         "visible": true,
         "nav_label": "",
         "heading": "Talk to us",
@@ -172,11 +172,11 @@
       },
       {
         "id": "devhub",
-        "sort": 120,
+        "sort": 130,
         "visible": true,
         "nav_label": "Dev Hub",
         "heading": "Development Hub",
-        "intro": "Projects, tools and resources from the Algorudix team, in one place.",
+        "intro": "Projects, tools and resources from the Algorudix team.",
         "body": "",
         "cta_label": "",
         "images": []
@@ -295,7 +295,7 @@
         "visible": true,
         "title": "Custom AI development",
         "category": "AI and machine learning",
-        "summary": "AI assistants, agents and prediction models built around your own data, documents and workflows.",
+        "summary": "Assistants and agents that work from your own data",
         "description": "Our AI engineers build bespoke artificial intelligence systems tailored to your business workflows. From generative models and knowledge assistants that answer from your documents to real-time predictive analytics, we turn AI research into production-ready software.",
         "features": [
           "Custom AI model development and fine-tuning",
@@ -331,7 +331,7 @@
         "visible": true,
         "title": "Business analysis & data intelligence",
         "category": "Business analysis and BI",
-        "summary": "We map how your business runs, find the bottlenecks and build Power BI and Domo dashboards your leaders actually use.",
+        "summary": "Process maps and dashboards your leaders use",
         "description": "Our business analysts and BI architects connect business strategy with technical execution. We audit processes, find operational bottlenecks, design the data model and build interactive dashboards that support confident decisions.",
         "features": [
           "Business requirements analysis and process mapping",
@@ -368,7 +368,7 @@
         "visible": true,
         "title": "Data engineering & ETL",
         "category": "Data infrastructure",
-        "summary": "Pipelines and cloud warehouses that collect, clean and move your data between systems automatically.",
+        "summary": "Pipelines that collect, clean and move your data",
         "description": "We build data architectures that become the single source of truth for your organisation: pipelines that collect, clean and synchronise data across older and modern platforms.",
         "features": [
           "Data integration",
@@ -405,7 +405,7 @@
         "visible": true,
         "title": "Business process automation",
         "category": "Automation",
-        "summary": "We take repetitive manual tasks off your team with Python, RPA and AI-powered workflows that plug into your tools.",
+        "summary": "Repeated manual tasks, taken off your team",
         "description": "Free your team from error-prone, repetitive work with robotic process automation and custom Python workflows that connect to the tools you already use.",
         "features": [
           "Workflow automation",
@@ -441,7 +441,7 @@
         "visible": true,
         "title": "Custom software development",
         "category": "Software engineering",
-        "summary": "Web applications, internal tools, client portals and SaaS products, built to your exact requirements.",
+        "summary": "Web apps, internal tools and client portals",
         "description": "We build software to your exact specification, from internal operations platforms to customer-facing SaaS applications, with clean architecture and a clear user experience.",
         "features": [
           "Web applications",
@@ -477,7 +477,7 @@
         "visible": true,
         "title": "Cloud & modern technology",
         "category": "Cloud infrastructure",
-        "summary": "Secure, scalable cloud setups, databases and APIs on Azure, AWS and Google Cloud.",
+        "summary": "Secure cloud setups, databases and APIs",
         "description": "We design, deploy and manage cloud environments built for reliability, speed and sensible running costs.",
         "features": [
           "Cloud solutions",
@@ -606,9 +606,134 @@
     ],
     "case_studies": [
       {
-        "id": "ai-business-assistant",
+        "id": "bulkpromptqueue-ai",
         "sort": 10,
         "visible": true,
+        "title": "BulkPromptQueue AI",
+        "tagline": "A Chrome extension that runs a whole list of AI prompts in order",
+        "industry": "AI tools",
+        "disciplines": "Browser extension",
+        "description": "Our own Chrome extension for running prompts in a queue on AI sites, published on the Chrome Web Store.",
+        "challenge": "Running a long list of prompts on an AI site means pasting them one at a time, waiting for each answer and saving the results by hand.",
+        "solution": "A side panel in Chrome where you paste prompts or import them from a file, connect a supported AI site and start the queue. The extension sends each prompt in turn, follows its progress and pauses when a reply cannot be confirmed. Prompts and history stay in the user’s own browser and go only to the AI service they connect.",
+        "results": [
+          "Live on the Chrome Web Store",
+          "Prompts imported from TXT or CSV, responses and logs exported",
+          "No publisher server: queues are stored on the user’s device"
+        ],
+        "metrics": [],
+        "technologies": [
+          "JavaScript",
+          "Chrome Manifest V3",
+          "Node.js",
+          "Python",
+          "Playwright"
+        ],
+        "figure": "queue",
+        "image": "",
+        "image_alt": "",
+        "url": "https://chromewebstore.google.com/detail/bulkpromptqueue-ai/ghflheicilkbiifaidnfcpiijdmgfekd"
+      },
+      {
+        "id": "synthetic-data-generator",
+        "sort": 20,
+        "visible": true,
+        "title": "AI synthetic data generator",
+        "tagline": "Realistic test data, generated from your own database schema",
+        "industry": "Data & AI",
+        "disciplines": "Azure OpenAI, web application",
+        "description": "An Azure application that reads a database schema and generates realistic synthetic datasets for it.",
+        "challenge": "Teams need realistic data to build and test with, but copying real customer records into test systems puts private information at risk.",
+        "solution": "Users sign in, upload a schema and let Azure OpenAI work out how the tables relate. The application then generates matching synthetic data as a background job and prepares the files for download.",
+        "results": [
+          "Built and deployed on Azure, with Microsoft sign-in",
+          "Table relationships analysed by AI",
+          "Datasets exported as CSV, Excel or ZIP"
+        ],
+        "metrics": [],
+        "technologies": [
+          "Azure OpenAI",
+          "GPT-4o",
+          "Python",
+          "Flask",
+          "React",
+          "Vite",
+          "Azure Blob Storage"
+        ],
+        "figure": "schema",
+        "image": "",
+        "image_alt": "",
+        "url": ""
+      },
+      {
+        "id": "aws-data-lake",
+        "sort": 30,
+        "visible": true,
+        "title": "Automated AWS data lake",
+        "tagline": "Raw files in, clean reporting tables out, with no manual steps",
+        "industry": "Data engineering",
+        "disciplines": "AWS, Snowflake",
+        "description": "An automated data lake on AWS that moves data through raw, cleaned and reporting-ready layers.",
+        "challenge": "Raw datasets have to be cleaned, checked and reshaped before anyone can report on them, and doing that by hand is slow and easy to get wrong.",
+        "solution": "A bronze, silver and gold (medallion) architecture on AWS. Terraform sets up the infrastructure, AWS Glue and Python move and transform the data into Snowflake, and Streamlit dashboards sit on top. Data is validated at every layer.",
+        "results": [
+          "Pipeline run time cut by 25%",
+          "Data validated at every layer",
+          "AWS infrastructure defined as code with Terraform"
+        ],
+        "metrics": [
+          {
+            "label": "Shorter pipeline run time",
+            "value": "25%"
+          }
+        ],
+        "technologies": [
+          "AWS Glue",
+          "AWS Lambda",
+          "Amazon S3",
+          "Terraform",
+          "Snowflake",
+          "Python",
+          "Streamlit"
+        ],
+        "figure": "layers",
+        "image": "",
+        "image_alt": "",
+        "url": ""
+      },
+      {
+        "id": "ethereum-fraud-detection",
+        "sort": 40,
+        "visible": true,
+        "title": "Ethereum fraud detection",
+        "tagline": "Machine learning that scores blockchain transactions for fraud",
+        "industry": "Blockchain",
+        "disciplines": "Machine learning, data pipeline",
+        "description": "A fraud detection system for Ethereum with scheduled analysis, real-time alerts and a monitoring dashboard.",
+        "challenge": "Spotting fraud on a blockchain takes two views at once: the full transaction history to learn from, and live transactions to act on.",
+        "solution": "Two modes in one system. Scheduled batches load transactions into PostgreSQL for historical analysis, and a live stream scores new ones as they arrive. A Random Forest model and anomaly detection rate the risk, and a React dashboard shows the results.",
+        "results": [
+          "Batch and real-time detection in one system",
+          "Known patterns and unusual behaviour both scored",
+          "Live monitoring dashboard"
+        ],
+        "metrics": [],
+        "technologies": [
+          "Python",
+          "Web3.py",
+          "PostgreSQL",
+          "Random Forest",
+          "React"
+        ],
+        "figure": "modes",
+        "image": "",
+        "image_alt": "",
+        "url": ""
+      },
+      {
+        "id": "ai-business-assistant",
+        "sort": 100,
+        "visible": false,
         "title": "AI business assistant",
         "tagline": "An assistant that handles customer questions and internal requests",
         "industry": "Enterprise services & SaaS",
@@ -642,14 +767,15 @@
           "Pinecone",
           "React"
         ],
-        "figure": "assistant",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "retail-analytics-dashboard",
-        "sort": 20,
-        "visible": true,
+        "sort": 110,
+        "visible": false,
         "title": "Retail analytics dashboard",
         "tagline": "One view of sales and stock for a multi-store retail chain",
         "industry": "Retail & e-commerce",
@@ -683,14 +809,15 @@
           "Azure Synapse",
           "Python"
         ],
-        "figure": "dashboard",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "automated-data-pipeline",
-        "sort": 30,
-        "visible": true,
+        "sort": 120,
+        "visible": false,
         "title": "Automated data pipeline",
         "tagline": "A pipeline that moves more than 10 million events a day",
         "industry": "Fintech & banking",
@@ -724,14 +851,15 @@
           "AWS S3 and Lambda",
           "Python"
         ],
-        "figure": "pipeline",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "business-management-app",
-        "sort": 40,
-        "visible": true,
+        "sort": 130,
+        "visible": false,
         "title": "Business management application",
         "tagline": "One platform for jobs, drivers, invoices and customers",
         "industry": "Logistics & supply chain",
@@ -767,9 +895,10 @@
           "PostgreSQL",
           "Docker"
         ],
-        "figure": "app",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       }
     ],
     "industries": [
@@ -794,7 +923,7 @@
             "value": "Data pipeline"
           }
         ],
-        "impact": "+38% inventory efficiency"
+        "impact": ""
       },
       {
         "id": "healthcare",
@@ -817,7 +946,7 @@
             "value": "Automation"
           }
         ],
-        "impact": "65% less time on admin work"
+        "impact": ""
       },
       {
         "id": "finance",
@@ -840,7 +969,7 @@
             "value": "Data pipeline"
           }
         ],
-        "impact": "99.8% reconciliation accuracy"
+        "impact": ""
       },
       {
         "id": "manufacturing",
@@ -863,7 +992,7 @@
             "value": "AI model"
           }
         ],
-        "impact": "−42% unplanned downtime"
+        "impact": ""
       },
       {
         "id": "startups",
@@ -886,7 +1015,7 @@
             "value": "Cloud"
           }
         ],
-        "impact": "4x faster launch"
+        "impact": ""
       },
       {
         "id": "education",
@@ -909,7 +1038,7 @@
             "value": "Dashboard"
           }
         ],
-        "impact": "+50% student engagement"
+        "impact": ""
       },
       {
         "id": "logistics",
@@ -932,7 +1061,7 @@
             "value": "Dashboard"
           }
         ],
-        "impact": "−22% fleet operating cost"
+        "impact": ""
       }
     ],
     "technologies": [
@@ -1109,21 +1238,21 @@
       {
         "id": "model-accuracy",
         "sort": 10,
-        "visible": true,
+        "visible": false,
         "value": "99.4%",
         "label": "Model accuracy"
       },
       {
         "id": "solutions-deployed",
         "sort": 20,
-        "visible": true,
+        "visible": false,
         "value": "150+",
         "label": "Solutions deployed"
       },
       {
         "id": "client-roi",
         "sort": 30,
-        "visible": true,
+        "visible": false,
         "value": "3.8x",
         "label": "Average client ROI"
       }
@@ -1238,70 +1367,59 @@
     ],
     "dev_hub_items": [
       {
-        "id": "dev-1",
+        "id": "bulkpromptqueue-store",
         "sort": 10,
         "visible": true,
-        "title": "Algorudix AI Agent Studio",
-        "description": "A playground for orchestrating several AI agents: prompt evaluation, RAG pipeline benchmarks and vector index testing.",
-        "url": "https://github.com/algorudix/ai-agent-studio",
+        "title": "BulkPromptQueue AI",
+        "description": "Our Chrome extension that runs a list of AI prompts in order. Install it from the Chrome Web Store.",
+        "url": "https://chromewebstore.google.com/detail/bulkpromptqueue-ai/ghflheicilkbiifaidnfcpiijdmgfekd",
         "category": "Projects",
-        "badge": "Production",
-        "updated": "2026-03-10"
+        "badge": "Live",
+        "updated": ""
       },
       {
-        "id": "dev-2",
+        "id": "bulkpromptqueue-site",
         "sort": 20,
         "visible": true,
-        "title": "Databricks & Domo sync connectors",
-        "description": "Two-way streaming connectors and dbt transformations between Delta lakehouses and BI dashboards.",
-        "url": "https://docs.algorudixai.com/connectors",
-        "category": "Tools",
-        "badge": "Integration",
-        "updated": "2026-03-12"
+        "title": "BulkPromptQueue AI website",
+        "description": "What the extension does and how to use it.",
+        "url": "https://bulkpromptqueue-ai-316.epiccherry16.chatgpt.site/",
+        "category": "Websites",
+        "badge": "Live",
+        "updated": ""
       },
       {
-        "id": "dev-3",
+        "id": "bulkpromptqueue-source",
         "sort": 30,
         "visible": true,
-        "title": "Algorudix cloud console",
-        "description": "Internal developer portal for monitoring services, API errors and cloud costs.",
-        "url": "https://console.algorudixai.com",
-        "category": "Websites",
-        "badge": "Live portal",
-        "updated": "2026-03-14"
+        "title": "BulkPromptQueue AI source code",
+        "description": "The extension’s code, tests and documentation on GitHub, available to read.",
+        "url": "https://github.com/algorudixai-cloud/promptqueue-ai",
+        "category": "Projects",
+        "badge": "Source available",
+        "updated": "2026-11-29"
       },
       {
-        "id": "dev-4",
+        "id": "bulkpromptqueue-manual",
         "sort": 40,
         "visible": true,
-        "title": "Full-stack SaaS starter",
-        "description": "A Next.js, TypeScript and Tailwind CSS starter with role-based access and Stripe billing.",
-        "url": "https://github.com/algorudix/enterprise-saas-starter",
+        "title": "BulkPromptQueue AI user manual",
+        "description": "A PDF guide to connecting an AI site and running a queue, written for version 3.1.6.",
+        "url": "https://github.com/algorudixai-cloud/promptqueue-ai/blob/main/docs/BulkPromptQueue-AI-User-Manual-3.1.6.pdf",
         "category": "Resources",
-        "badge": "Open source",
-        "updated": "2026-03-15"
+        "badge": "Guide",
+        "updated": ""
       },
       {
-        "id": "dev-5",
+        "id": "bulkpromptqueue-privacy",
         "sort": 50,
         "visible": true,
-        "title": "Vector search benchmark",
-        "description": "An open test harness comparing Pinecone, Qdrant, Milvus and pgvector on more than 10 million embeddings.",
-        "url": "https://benchmarks.algorudixai.com",
-        "category": "Tools",
-        "badge": "Benchmark",
-        "updated": "2026-03-18"
-      },
-      {
-        "id": "dev-6",
-        "sort": 60,
-        "visible": true,
-        "title": "Developer documentation and API",
-        "description": "Guides, OpenAPI specifications, SDK references and quick-start tutorials.",
-        "url": "https://developers.algorudixai.com",
-        "category": "Websites",
-        "badge": "Docs",
-        "updated": "2026-03-19"
+        "title": "BulkPromptQueue AI privacy policy",
+        "description": "What the extension stores, where your prompts go and the choices you have.",
+        "url": "https://algorudixai-cloud.github.io/flow-batch-studio-privacy/",
+        "category": "Resources",
+        "badge": "Policy",
+        "updated": "2026-11-29"
       }
     ],
     "policies": [

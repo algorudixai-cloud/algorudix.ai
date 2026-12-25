@@ -154,6 +154,7 @@ export function CaseStudyDialog({ study, onClose, onSimilar }: { study: CaseStud
           {c.technologies.length > 0 && (<><h3>Technology</h3><p className="t-body">{c.technologies.join(', ')}</p></>)}
           <div className="dialog__actions">
             <button type="button" className="btn" onClick={() => onSimilar(c.title)}>Start a similar project</button>
+            {c.url && <a className="link" href={c.url} target="_blank" rel="noopener noreferrer">See it live</a>}
             <button type="button" className="link" onClick={onClose}>Close</button>
           </div>
         </>

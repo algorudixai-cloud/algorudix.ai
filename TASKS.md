@@ -1,12 +1,22 @@
 # Algorudix.ai redesign: live task list
 
-**Last updated:** 2026-11-05, 11:57 IST
-**Now working on:** the admin editor is built and tested; next is the final report and a pull request for you
-**Branch:** `claude/serene-brahmagupta-dx8kqa` (nothing goes live until you approve a PR to `main`)
+**Last updated:** 2026-12-22
+**Now working on:** SaaS redesign, new logo and real content, ready for your review
+**Branch:** `claude/admiring-turing-vz86p3` (nothing goes live until you approve a PR to `main`)
 
 Legend: ✅ done · 🔄 in progress · ⏳ to do
 
-## ✅ The premium redesign (your reference: saturam.com)
+## ✅ The SaaS redesign (current)
+White, navy and one blue; Host Grotesk type; no gradients, glows, icon cards or fake devices.
+
+- ✅ **New logo:** one line that draws an "A" and loops back into itself (site, favicon, admin)
+- ✅ **Hero:** a working invoice-matching demo. The matching runs in the browser on sample data, and any amount can be changed
+- ✅ **Projects:** drawn diagrams instead of pasted screenshots, with a live link for the Chrome extension
+- ✅ **How a project runs:** a real ten-week plan
+- ✅ In the demo and the task steps, blue marks work the AI does and navy marks work your team keeps
+- ✅ Dark mode, phone layout, Dev Hub, pop-ups, 404 page and admin restyled to match
+
+## Earlier: the first premium redesign (replaced)
 You said the orange version looked too old, then pointed at saturam.com. This version takes that *style*
 (light and airy, bold type, vivid gradients, product screens in device mockups, lots of motion), never
 their logo, words or pictures. Every word on the page still comes from your content database.
@@ -63,9 +73,10 @@ their logo, words or pictures. Every word on the page still comes from your cont
 - ✅ First redesign (orange "printed annual"), kept as checkpoint `8d151c6`
 - ✅ 3 previews (clean / bold colour / dark) → you chose the saturam.com style instead
 
-## Needs your input (no rush, all editable in the admin later)
-- **The figures under the hero** (99.4% model accuracy, 150+ solutions deployed, 3.8x average ROI) are now big and animated. They came from your old site; please confirm they're real, or hide them in the admin.
-- **The case-study numbers** (78% resolved automatically, $380k a year, and so on): same question.
-- **Social media links:** add your real profiles and they appear in the footer.
-- **Dev Hub links:** `docs.`, `console.`, `benchmarks.` and `developers.algorudixai.com` don't exist yet.
-- **Testimonials** (Sarah Jenkins and others) stay hidden unless they're real clients.
+## Needs your input (all editable in the admin)
+Updated 2026-12-22, when the placeholder content was replaced with real projects and links.
+
+- **Hidden until confirmed:** the hero figures (99.4%, 150+, 3.8x), the four old case studies and the testimonials. Switch any of them back on in the admin if you can back it up.
+- **Removed:** the "Example result" figure on each industry, and the Dev Hub links that didn't work.
+- **Please confirm:** 24/7 priority support, the industries list, and the ten-week timeline.
+- **Social media links:** GitHub and Instagram are in. Add LinkedIn, X or Facebook if you have them.

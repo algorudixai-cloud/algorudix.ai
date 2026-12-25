@@ -7,33 +7,24 @@
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://api.fontshare.com" />
-    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
-    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&display=swap" rel="stylesheet" />
     <style>
-      :root { color-scheme: light; }
-      * { box-sizing: border-box; }
-      body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 24px; overflow: hidden; background: #fff; color: #3b4262; font-family: Satoshi, system-ui, -apple-system, 'Segoe UI', sans-serif; text-align: center; }
-      .blob { position: fixed; border-radius: 50%; filter: blur(70px); z-index: -1; }
-      .a { width: 620px; height: 620px; right: -200px; top: -240px; background: radial-gradient(circle, #dccfff, transparent 70%); }
-      .b { width: 520px; height: 520px; left: -200px; bottom: -240px; background: radial-gradient(circle, #ffdccc, transparent 70%); }
-      .brand { display: inline-flex; align-items: center; gap: 10px; color: #0b1033; font-weight: 800; font-size: 20px; letter-spacing: -0.025em; text-decoration: none; }
-      .brand img { width: 34px; height: 34px; }
-      .code { margin: 48px 0 0; font-size: clamp(96px, 18vw, 180px); font-weight: 800; line-height: 1; letter-spacing: -0.05em; background: linear-gradient(115deg, #6c3bff, #2f6bff 55%, #19c3e6); -webkit-background-clip: text; background-clip: text; color: transparent; }
-      h1 { margin: 12px 0 0; color: #0b1033; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.03em; }
-      p { margin: 16px auto 0; max-width: 44ch; font-size: 18px; line-height: 1.6; }
-      .btn { display: inline-flex; align-items: center; gap: 10px; margin-top: 32px; height: 54px; padding: 0 28px; border-radius: 999px; color: #fff; font-weight: 700; text-decoration: none; background: linear-gradient(115deg, #6c3bff, #2f6bff 55%, #19c3e6); box-shadow: 0 14px 30px -12px rgba(76, 50, 255, 0.65); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
-      .btn:hover { transform: translateY(-2px); }
+      body { margin: 0; min-height: 100vh; display: grid; align-items: center; background: #fff; color: #0b1628; font: 18px/1.55 'Host Grotesk', system-ui, sans-serif; }
+      main { padding: 32px clamp(20px, 5vw, 80px); max-width: 720px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; color: inherit; font-weight: 700; font-size: 21px; letter-spacing: -0.03em; text-decoration: none; }
+      .brand img { width: 32px; height: 32px; }
+      h1 { margin: 56px 0 0; font-size: clamp(34px, 6vw, 64px); line-height: 1.05; letter-spacing: -0.035em; }
+      p { margin: 20px 0 0; max-width: 46ch; }
+      .btn { display: inline-flex; align-items: center; margin-top: 32px; min-height: 48px; padding: 0 22px; border-radius: 8px; color: #fff; font-weight: 600; text-decoration: none; background: #1a56f0; }
+      .btn:hover { background: #1245c9; }
     </style>
   </head>
   <body>
-    <span class="blob a" aria-hidden="true"></span><span class="blob b" aria-hidden="true"></span>
     <main>
       <a class="brand" href="/"><img src="/favicon.svg" alt="" />Algorudix.ai</a>
-      <p class="code" aria-hidden="true">404</p>
       <h1>This page has moved</h1>
       <p>The page you were looking for is not here. Everything about our work is on the home page.</p>
-      <a class="btn" href="/">Go to the home page →</a>
+      <a class="btn" href="/">Go to the home page</a>
     </main>
   </body>
 </html>
