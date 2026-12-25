@@ -21,16 +21,16 @@ export function Footer({ onNavigate, onPolicy, onBook }: FooterProps) {
   return (
     <footer id="main-footer" className="footer">
       <div className="wrap">
+        <p className="footer__name"><Mark /><span>{settings.name}</span></p>
         <div className="footer__top">
           <div className="footer__about">
-            <a className="brand" href="#home" onClick={(e) => { e.preventDefault(); onNavigate('home'); }}><Mark /><span>{settings.name}</span></a>
             <p>{settings.tagline || settings.description}</p>
             {socials.length > 0 && (
               <div className="socials">{socials.map(([url, label]) => <a key={label} href={url} rel="noopener noreferrer" target="_blank">{label}</a>)}</div>
             )}
           </div>
           <nav aria-label="Site">
-            <h2>Site</h2>
+            <h2 className="small">Site</h2>
             <ul>
               <li><a href="#home" onClick={(e) => { e.preventDefault(); onNavigate('home'); }}>Home</a></li>
               {links.map((s) => (
@@ -44,11 +44,11 @@ export function Footer({ onNavigate, onPolicy, onBook }: FooterProps) {
             </ul>
           </nav>
           <div>
-            <h2>Legal</h2>
+            <h2 className="small">Legal</h2>
             <ul>{site.policies.map((p) => <li key={p.id}><button type="button" onClick={() => onPolicy(p.id)}>{p.title}</button></li>)}</ul>
           </div>
           <div>
-            <h2>{f.heading || 'Talk to us'}</h2>
+            <h2 className="small">{f.heading || 'Talk to us'}</h2>
             <ul>
               <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>
               {settings.phones.map((p) => <li key={p}><a href={telHref(p)}>{p}</a></li>)}

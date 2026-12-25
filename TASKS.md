@@ -1,12 +1,22 @@
 # Algorudix.ai redesign: live task list
 
 **Last updated:** 2026-12-22
-**Now working on:** real content (projects, links) ready for your review
+**Now working on:** SaaS redesign, new logo and real content, ready for your review
 **Branch:** `claude/admiring-turing-vz86p3` (nothing goes live until you approve a PR to `main`)
 
 Legend: ✅ done · 🔄 in progress · ⏳ to do
 
-## ✅ The premium redesign (your reference: saturam.com)
+## ✅ The SaaS redesign (current)
+White, navy and one blue; Host Grotesk type; no gradients, glows, icon cards or fake devices.
+
+- ✅ **New logo:** one line that draws an "A" and loops back into itself (site, favicon, admin)
+- ✅ **Hero:** a working invoice-matching demo. The matching runs in the browser on sample data, and any amount can be changed
+- ✅ **Projects:** drawn diagrams instead of pasted screenshots, with a live link for the Chrome extension
+- ✅ **How a project runs:** a real ten-week plan
+- ✅ In the demo and the task steps, blue marks work the AI does and navy marks work your team keeps
+- ✅ Dark mode, phone layout, Dev Hub, pop-ups, 404 page and admin restyled to match
+
+## Earlier: the first premium redesign (replaced)
 You said the orange version looked too old, then pointed at saturam.com. This version takes that *style*
 (light and airy, bold type, vivid gradients, product screens in device mockups, lots of motion), never
 their logo, words or pictures. Every word on the page still comes from your content database.

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type MouseEvent } from 'react';
 import { section, site, type Section } from '../content';
 import { useTheme } from '../context/ThemeContext';
-import { Arrow, Icon, Mark } from './icons';
+import { Icon, Mark } from './icons';
 
 export type Page = 'home' | 'devhub';
 
@@ -69,7 +69,7 @@ export function Nav({ page, onNavigate, onBook }: NavProps) {
         </nav>
         <div className="nav__end">
           <ThemeButton id="theme-toggle-btn" />
-          <button type="button" className="btn btn--primary btn--sm nav__cta" onClick={onBook}>{action}</button>
+          <button type="button" className="btn nav__cta" onClick={onBook}>{action}</button>
           <button id="nav-mobile-toggle" type="button" className="icon-btn nav__menu" aria-label="Open the menu"
             aria-haspopup="dialog" aria-expanded={open} aria-controls="mobile-drawer" onClick={() => setOpen(true)}>
             <Icon name="menu" />
@@ -93,7 +93,7 @@ export function Nav({ page, onNavigate, onBook }: NavProps) {
               ))}
             </nav>
             <div className="sheet__end">
-              <button type="button" className="btn btn--primary btn--block" onClick={() => { setOpen(false); onBook(); }}>{action}<Arrow /></button>
+              <button type="button" className="btn btn--block" onClick={() => { setOpen(false); onBook(); }}>{action}</button>
               <a className="link" href={`mailto:${site.settings.email}`}>{site.settings.email}</a>
               <ThemeButton id="mobile-theme-toggle-btn" />
             </div>

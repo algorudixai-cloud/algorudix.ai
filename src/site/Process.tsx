@@ -1,41 +1,44 @@
 import { useRef, type CSSProperties } from 'react';
 import { section, site } from '../content';
-import { Icon } from './icons';
-import { useInView } from './motion';
+import { useInView } from './hooks';
 import { Rise } from './Rise';
 
-/** How a project runs: five stages on a line that fills, stage by stage, as it comes into view. */
+const WEEKS = 10;
+/** "Weeks 3–8" → [3, 8]; anything without numbers ("Ongoing") runs on past the last week. */
+const span = (duration: string): [number, number] => {
+  const n = (duration.match(/\d+/g) ?? []).map(Number);
+  return n.length ? [n[0], n[1] ?? n[0]] : [WEEKS + 1, WEEKS + 2];
+};
+
+/** The plan of a project, drawn as a plan: five stages against ten weeks. */
 export function Process() {
   const s = section('process');
-  const stages = site.process_steps;
-  const ref = useRef<HTMLDivElement>(null);
-  const on = useInView(ref, { margin: '0px 0px -30% 0px' });
-  if (!stages.length) return null;
+  const ref = useRef<HTMLOListElement>(null);
+  const on = useInView(ref);
+  if (!site.process_steps.length) return null;
   return (
-    <section id="process" className="section section--soft" aria-labelledby="process-title">
+    <section id="process" className="section section--navy" aria-labelledby="process-title">
       <div className="wrap">
-        <div className="head">
+        <div className="cols head">
           <Rise id="process-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
-        <div ref={ref} className={`timeline${on ? ' is-on' : ''}`} style={{ ['--p' as string]: on ? 1 : 0 } as CSSProperties}>
-          <span className="timeline__line" aria-hidden="true"><span /></span>
-          <ol className="timeline__list">
-            {stages.map((st, i) => (
-              <li key={st.id} className="tstage" data-reveal style={{ ['--i' as string]: i } as CSSProperties}>
-                <span className="tstage__dot" aria-hidden="true">{i + 1}</span>
-                <div className="card tstage__card">
-                  {st.duration && <span className="chip" style={{ justifySelf: 'start' }}>{st.duration}</span>}
-                  <h3 className="h3">{st.title}</h3>
-                  <p>{st.summary}</p>
-                  {st.deliverables.length > 0 && (
-                    <ul className="ticks" aria-label="You get">
-                      {st.deliverables.map((d) => <li key={d}><Icon name="check" />{d}</li>)}
-                    </ul>
-                  )}
-                </div>
-              </li>
-            ))}
+        <div className="plan" data-ui>
+          <div className="plan__weeks" aria-hidden="true">
+            <span className="plan__label">Week</span>
+            <span className="plan__scale">{Array.from({ length: WEEKS }, (_, i) => <span key={i}>{i + 1}</span>)}<span className="plan__on">Ongoing</span></span>
+          </div>
+          <ol ref={ref} className={on ? 'is-on' : ''}>
+            {site.process_steps.map((st, i) => {
+              const [a, b] = span(st.duration);
+              return (
+                <li key={st.id} className="stage" style={{ ['--i' as string]: i } as CSSProperties}>
+                  <div className="stage__what"><h3 className="h3">{st.title}</h3><p>{st.summary}</p></div>
+                  <div className="stage__track"><span className="stage__bar" style={{ gridColumn: `${a} / ${b + 1}` }}><span className="sr-only">{st.duration}</span></span></div>
+                  <div className="stage__get"><p className="stage__when">{st.duration}</p>{st.deliverables.length > 0 && <p>{st.deliverables.join(', ')}</p>}</div>
+                </li>
+              );
+            })}
           </ol>
         </div>
       </div>

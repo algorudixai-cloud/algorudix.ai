@@ -51,7 +51,7 @@ function Site() {
   }, []);
 
   useEffect(() => {
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#080b22' : '#ffffff');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0b1322' : '#ffffff');
   }, [theme]);
 
   useReveal([route]);
@@ -94,12 +94,12 @@ function Site() {
         ) : (
           <>
             <Hero onBook={() => book()} onShowTasks={() => scrollToId('tasks')} />
-            {isShown('services') && <Services onOpen={setService} onBook={() => book()} />}
-            {isShown('intro') && <Intro />}
-            {isShown('tools') && <Tools onBook={() => toContact()} />}
-            {isShown('tasks') && <Tasks onAsk={(task) => toContact(undefined, `We would like to automate: ${task.toLowerCase()}.`)} />}
-            {isShown('process') && <Process />}
             {isShown('work') && <Work onOpen={setStudy} />}
+            {isShown('intro') && <Intro />}
+            {isShown('tasks') && <Tasks onAsk={(task) => toContact(undefined, `We would like to automate: ${task.toLowerCase()}.`)} />}
+            {isShown('services') && <Services onOpen={setService} onBook={() => book()} />}
+            {isShown('tools') && <Tools onBook={() => toContact()} />}
+            {isShown('process') && <Process />}
             {isShown('industries') && <Industries onBook={() => book()} />}
             {isShown('about') && <About onBook={() => book()} />}
             {isShown('faq') && <Faq onBook={() => book()} />}

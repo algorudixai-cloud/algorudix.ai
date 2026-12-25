@@ -43,15 +43,26 @@
         "sort": 10,
         "visible": true,
         "nav_label": "",
-        "heading": "AI automation for",
-        "intro": "Algorudix is a Bengaluru team of business analysts and engineers. We study how your business runs, then build the AI automation, dashboards and software that take repeated work off your people.",
-        "body": "invoice matching\nweekly reports\ncustomer support\ndata entry\nstock planning",
+        "heading": "Automate the work you repeat",
+        "intro": "We are a Bengaluru team of business analysts and engineers. We build AI automation, dashboards and software around the way your business already works.",
+        "body": "Sample data. Change any amount and the match is worked out again, here in your browser.",
         "cta_label": "Book a free consultation",
         "images": []
       },
       {
-        "id": "intro",
+        "id": "work",
         "sort": 20,
+        "visible": true,
+        "nav_label": "Work",
+        "heading": "Selected work",
+        "intro": "Four projects we have built, from a published Chrome extension to a cloud data lake. Choose one to read how it was done.",
+        "body": "",
+        "cta_label": "",
+        "images": []
+      },
+      {
+        "id": "intro",
+        "sort": 30,
         "visible": true,
         "nav_label": "",
         "heading": "We start with how you work",
@@ -62,7 +73,7 @@
       },
       {
         "id": "tasks",
-        "sort": 30,
+        "sort": 40,
         "visible": true,
         "nav_label": "",
         "heading": "Pick a task your team repeats",
@@ -73,7 +84,7 @@
       },
       {
         "id": "services",
-        "sort": 40,
+        "sort": 50,
         "visible": true,
         "nav_label": "Services",
         "heading": "What we build",
@@ -84,7 +95,7 @@
       },
       {
         "id": "tools",
-        "sort": 45,
+        "sort": 60,
         "visible": true,
         "nav_label": "",
         "heading": "Works with the tools you already use",
@@ -95,7 +106,7 @@
       },
       {
         "id": "process",
-        "sort": 50,
+        "sort": 70,
         "visible": true,
         "nav_label": "How we work",
         "heading": "How a project runs",
@@ -105,19 +116,8 @@
         "images": []
       },
       {
-        "id": "work",
-        "sort": 60,
-        "visible": true,
-        "nav_label": "Work",
-        "heading": "Selected work",
-        "intro": "Four projects we have built, from a published Chrome extension to a cloud data lake. Choose one to read how it was done.",
-        "body": "",
-        "cta_label": "",
-        "images": []
-      },
-      {
         "id": "industries",
-        "sort": 70,
+        "sort": 80,
         "visible": true,
         "nav_label": "",
         "heading": "Industries we work in",
@@ -128,7 +128,7 @@
       },
       {
         "id": "about",
-        "sort": 80,
+        "sort": 90,
         "visible": true,
         "nav_label": "About",
         "heading": "Who we are",
@@ -139,7 +139,7 @@
       },
       {
         "id": "faq",
-        "sort": 90,
+        "sort": 100,
         "visible": true,
         "nav_label": "",
         "heading": "Questions",
@@ -150,7 +150,7 @@
       },
       {
         "id": "contact",
-        "sort": 100,
+        "sort": 110,
         "visible": true,
         "nav_label": "",
         "heading": "Tell us what to automate",
@@ -161,7 +161,7 @@
       },
       {
         "id": "footer",
-        "sort": 110,
+        "sort": 120,
         "visible": true,
         "nav_label": "",
         "heading": "Talk to us",
@@ -172,7 +172,7 @@
       },
       {
         "id": "devhub",
-        "sort": 120,
+        "sort": 130,
         "visible": true,
         "nav_label": "Dev Hub",
         "heading": "Development Hub",
@@ -629,9 +629,10 @@
           "Python",
           "Playwright"
         ],
-        "figure": "image",
-        "image": "media/work/bulkpromptqueue-ai.jpg",
-        "image_alt": "The BulkPromptQueue AI panel with three prompts entered, a file import box and a Start queue button."
+        "figure": "queue",
+        "image": "",
+        "image_alt": "",
+        "url": "https://chromewebstore.google.com/detail/bulkpromptqueue-ai/ghflheicilkbiifaidnfcpiijdmgfekd"
       },
       {
         "id": "synthetic-data-generator",
@@ -659,9 +660,10 @@
           "Vite",
           "Azure Blob Storage"
         ],
-        "figure": "image",
-        "image": "media/work/synthetic-data-generator.jpg",
-        "image_alt": "The sign-in screen of the AI Synthetic Data Generator, with a Sign in with Microsoft button."
+        "figure": "schema",
+        "image": "",
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "aws-data-lake",
@@ -694,9 +696,10 @@
           "Python",
           "Streamlit"
         ],
-        "figure": "image",
-        "image": "media/work/aws-data-lake.jpg",
-        "image_alt": "Diagram of the data lake: bronze for raw ingestion, silver for cleaned and conformed data, gold for curated reporting."
+        "figure": "layers",
+        "image": "",
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "ethereum-fraud-detection",
@@ -722,9 +725,10 @@
           "Random Forest",
           "React"
         ],
-        "figure": "image",
-        "image": "media/work/fraud-detection.jpg",
-        "image_alt": "The Blockchain Fraud Detection app, offering scheduled batch processing or real-time stream processing."
+        "figure": "modes",
+        "image": "",
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "ai-business-assistant",
@@ -763,9 +767,10 @@
           "Pinecone",
           "React"
         ],
-        "figure": "assistant",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "retail-analytics-dashboard",
@@ -804,9 +809,10 @@
           "Azure Synapse",
           "Python"
         ],
-        "figure": "dashboard",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "automated-data-pipeline",
@@ -845,9 +851,10 @@
           "AWS S3 and Lambda",
           "Python"
         ],
-        "figure": "pipeline",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       },
       {
         "id": "business-management-app",
@@ -888,9 +895,10 @@
           "PostgreSQL",
           "Docker"
         ],
-        "figure": "app",
+        "figure": "none",
         "image": "",
-        "image_alt": ""
+        "image_alt": "",
+        "url": ""
       }
     ],
     "industries": [

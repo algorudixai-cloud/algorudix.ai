@@ -74,7 +74,7 @@ export interface ProcessStep extends Row {
   deliverables: string[];
 }
 
-export type FigureKind = 'assistant' | 'dashboard' | 'pipeline' | 'app' | 'image';
+export type FigureKind = 'none' | 'queue' | 'schema' | 'layers' | 'modes' | 'image';
 
 export interface CaseStudy extends Row {
   title: string;
@@ -90,6 +90,7 @@ export interface CaseStudy extends Row {
   figure: FigureKind;
   image: string;
   image_alt: string;
+  url: string;
 }
 
 export interface Industry extends Row {
