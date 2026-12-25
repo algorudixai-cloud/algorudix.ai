@@ -20,7 +20,7 @@ export function DevHub({ onHome }: { onHome: () => void }) {
   return (
     <section className="section hub" aria-labelledby="devhub-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <h1 id="devhub-title" className="h2" data-load>{s.heading}</h1>
           <div data-load>
             {s.intro && <p className="lead">{s.intro}</p>}

@@ -9,7 +9,7 @@ export function Tools({ onBook }: { onBook: () => void }) {
   return (
     <section id="tools" className="section" aria-labelledby="tools-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <Rise id="tools-title" className="h2" text={s.heading} />
           <div data-reveal>
             {s.intro && <p className="lead">{s.intro}</p>}

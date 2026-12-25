@@ -7,7 +7,7 @@ export function Services({ onOpen, onBook }: { onOpen: (s: Service) => void; onB
   return (
     <section id="services" className="section" aria-labelledby="services-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <Rise id="services-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
@@ -16,7 +16,7 @@ export function Services({ onOpen, onBook }: { onOpen: (s: Service) => void; onB
             <li key={svc.id} className="index__row" data-reveal>
               <h3 className="h3"><button type="button" onClick={() => onOpen(svc)}>{svc.title}</button></h3>
               <p>{svc.summary}</p>
-              <p className="small">{svc.tech.slice(0, 5).join(', ')}</p>
+              <p className="small">{svc.tech.slice(0, 3).join(', ')}</p>
             </li>
           ))}
         </ul>

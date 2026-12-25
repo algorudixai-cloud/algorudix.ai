@@ -44,8 +44,8 @@
         "visible": true,
         "nav_label": "",
         "heading": "Automate the work you repeat",
-        "intro": "We are a Bengaluru team of business analysts and engineers. We build AI automation, dashboards and software around the way your business already works.",
-        "body": "Sample data. Change any amount and the match is worked out again, here in your browser.",
+        "intro": "AI automation, dashboards and software, built around the way your business already works.",
+        "body": "Sample data. Change any amount to match it again.",
         "cta_label": "Book a free consultation",
         "images": []
       },
@@ -55,7 +55,7 @@
         "visible": true,
         "nav_label": "Work",
         "heading": "Selected work",
-        "intro": "Four projects we have built, from a published Chrome extension to a cloud data lake. Choose one to read how it was done.",
+        "intro": "Four projects we have built.",
         "body": "",
         "cta_label": "",
         "images": []
@@ -66,7 +66,7 @@
         "visible": true,
         "nav_label": "",
         "heading": "We start with how you work",
-        "intro": "Most businesses already know which work eats their week: copying data between systems, building the same report every Monday, answering the same questions. Our business analysts sit with your team and map that work as it really happens. Then our engineers automate the parts a machine should do, and leave the decisions with your people.",
+        "intro": "We map the work, automate the routine and leave the decisions with your people.",
         "body": "Email, Spreadsheets, Accounting, CRM, ERP | Dashboards, Reports, Alerts, Apps",
         "cta_label": "",
         "images": []
@@ -77,7 +77,7 @@
         "visible": true,
         "nav_label": "",
         "heading": "Pick a task your team repeats",
-        "intro": "See how we would automate it: what the AI does, what a person still checks, and what you get at the end.",
+        "intro": "See what the AI does and what your team still checks.",
         "body": "",
         "cta_label": "Ask us about your task",
         "images": []
@@ -88,8 +88,8 @@
         "visible": true,
         "nav_label": "Services",
         "heading": "What we build",
-        "intro": "We build AI assistants that answer from your own documents, dashboards that put every number in one place, data pipelines that keep your systems in step, and the custom software that ties it all together.",
-        "body": "Six services, one team. Every project starts with a free consultation.",
+        "intro": "Six services, one team.",
+        "body": "Every project starts with a free consultation.",
         "cta_label": "Book a free consultation",
         "images": []
       },
@@ -99,7 +99,7 @@
         "visible": true,
         "nav_label": "",
         "heading": "Works with the tools you already use",
-        "intro": "We build on the platforms your team already knows, from Power BI and Python to Azure, AWS and the leading AI models, so nothing has to be replaced to get started.",
+        "intro": "Nothing has to be replaced to get started.",
         "body": "",
         "cta_label": "Talk to our team",
         "images": []
@@ -110,7 +110,7 @@
         "visible": true,
         "nav_label": "How we work",
         "heading": "How a project runs",
-        "intro": "Five stages, about ten weeks from the first call to a live system. You see working software at a demo every two weeks.",
+        "intro": "About ten weeks from first call to live system, with a demo every two weeks.",
         "body": "",
         "cta_label": "",
         "images": []
@@ -121,7 +121,7 @@
         "visible": true,
         "nav_label": "",
         "heading": "Industries we work in",
-        "intro": "The details change from one industry to the next. The problems rarely do: repeated tasks, scattered data and reports that arrive too late.",
+        "intro": "Different industries, the same repeated tasks.",
         "body": "",
         "cta_label": "Book a free consultation",
         "images": []
@@ -132,7 +132,7 @@
         "visible": true,
         "nav_label": "About",
         "heading": "Who we are",
-        "intro": "Algorudix is a team of business analysts and engineers in Bengaluru. Analysts and engineers work side by side on every project, from the first workshop to the day it goes live, so what we build fits how your business really works. You own everything we make for you: the code, the models and the data.",
+        "intro": "Business analysts and engineers, side by side on every project. You own everything we make for you.",
         "body": "",
         "cta_label": "Talk to the team",
         "images": []
@@ -154,7 +154,7 @@
         "visible": true,
         "nav_label": "",
         "heading": "Tell us what to automate",
-        "intro": "Describe the work and the systems involved. We will come back with a short plan for how we would automate it.",
+        "intro": "Describe the work. We will come back with a short plan.",
         "body": "Thank you. Your enquiry has reached us and we will be in touch soon.",
         "cta_label": "Send enquiry",
         "images": []
@@ -176,7 +176,7 @@
         "visible": true,
         "nav_label": "Dev Hub",
         "heading": "Development Hub",
-        "intro": "Projects, tools and resources from the Algorudix team, in one place.",
+        "intro": "Projects, tools and resources from the Algorudix team.",
         "body": "",
         "cta_label": "",
         "images": []
@@ -295,7 +295,7 @@
         "visible": true,
         "title": "Custom AI development",
         "category": "AI and machine learning",
-        "summary": "AI assistants, agents and prediction models built around your own data, documents and workflows.",
+        "summary": "Assistants and agents that work from your own data",
         "description": "Our AI engineers build bespoke artificial intelligence systems tailored to your business workflows. From generative models and knowledge assistants that answer from your documents to real-time predictive analytics, we turn AI research into production-ready software.",
         "features": [
           "Custom AI model development and fine-tuning",
@@ -331,7 +331,7 @@
         "visible": true,
         "title": "Business analysis & data intelligence",
         "category": "Business analysis and BI",
-        "summary": "We map how your business runs, find the bottlenecks and build Power BI and Domo dashboards your leaders actually use.",
+        "summary": "Process maps and dashboards your leaders use",
         "description": "Our business analysts and BI architects connect business strategy with technical execution. We audit processes, find operational bottlenecks, design the data model and build interactive dashboards that support confident decisions.",
         "features": [
           "Business requirements analysis and process mapping",
@@ -368,7 +368,7 @@
         "visible": true,
         "title": "Data engineering & ETL",
         "category": "Data infrastructure",
-        "summary": "Pipelines and cloud warehouses that collect, clean and move your data between systems automatically.",
+        "summary": "Pipelines that collect, clean and move your data",
         "description": "We build data architectures that become the single source of truth for your organisation: pipelines that collect, clean and synchronise data across older and modern platforms.",
         "features": [
           "Data integration",
@@ -405,7 +405,7 @@
         "visible": true,
         "title": "Business process automation",
         "category": "Automation",
-        "summary": "We take repetitive manual tasks off your team with Python, RPA and AI-powered workflows that plug into your tools.",
+        "summary": "Repeated manual tasks, taken off your team",
         "description": "Free your team from error-prone, repetitive work with robotic process automation and custom Python workflows that connect to the tools you already use.",
         "features": [
           "Workflow automation",
@@ -441,7 +441,7 @@
         "visible": true,
         "title": "Custom software development",
         "category": "Software engineering",
-        "summary": "Web applications, internal tools, client portals and SaaS products, built to your exact requirements.",
+        "summary": "Web apps, internal tools and client portals",
         "description": "We build software to your exact specification, from internal operations platforms to customer-facing SaaS applications, with clean architecture and a clear user experience.",
         "features": [
           "Web applications",
@@ -477,7 +477,7 @@
         "visible": true,
         "title": "Cloud & modern technology",
         "category": "Cloud infrastructure",
-        "summary": "Secure, scalable cloud setups, databases and APIs on Azure, AWS and Google Cloud.",
+        "summary": "Secure cloud setups, databases and APIs",
         "description": "We design, deploy and manage cloud environments built for reliability, speed and sensible running costs.",
         "features": [
           "Cloud solutions",

@@ -11,8 +11,8 @@ export function Hero({ onBook, onShowTasks }: { onBook: () => void; onShowTasks:
     <section id="home" className="hero" aria-labelledby="hero-title">
       <div className="wrap">
         <h1 id="hero-title" className="hero__title" data-load style={d(0)}>{hero.heading}</h1>
-        <div className="hero__row" data-load style={d(0.08)}>
-          <p className="lead">{hero.intro}</p>
+        <div data-load style={d(0.08)}>
+          <p className="lead hero__lead">{hero.intro}</p>
           <div className="hero__actions">
             <button type="button" className="btn" onClick={onBook}>{hero.cta_label || 'Book a free consultation'}</button>
             {isShown('tasks') && <a className="btn btn--quiet" href="#tasks" onClick={(e) => { e.preventDefault(); onShowTasks(); }}>See what we automate</a>}

@@ -8,22 +8,24 @@ export function parseFlow(body: string) {
   return { inputs: list(a), outputs: list(b) };
 }
 
-/** The approach in words, with the systems it starts from and what the team gets back. */
+const WE_DO = ['Map how the work happens', 'Connect your systems', 'Automate the routine', 'Flag what needs a person'];
+
+/** From the systems a client has, through what we do, to what the team gets: three equal columns. */
 export function Intro() {
   const s = section('intro');
   const { inputs, outputs } = parseFlow(s.body);
+  const columns: [string, string[]][] = [['You have', inputs], ['We do', WE_DO], ['You get', outputs]];
   return (
     <section id="intro" className="section" aria-labelledby="intro-title">
-      <div className="wrap cols">
-        <Rise id="intro-title" className="h2" text={s.heading} />
-        <div>
-          <p className="lead" data-reveal>{s.intro}</p>
-          {inputs.length > 0 && outputs.length > 0 && (
-            <div className="flow" data-reveal>
-              <div><h3 className="h3">What you already have</h3><ul>{inputs.map((x) => <li key={x}>{x}</li>)}</ul></div>
-              <div className="flow__out"><h3 className="h3">What your team gets</h3><ul>{outputs.map((x) => <li key={x}>{x}</li>)}</ul></div>
-            </div>
-          )}
+      <div className="wrap">
+        <div className="head">
+          <Rise id="intro-title" className="h2" text={s.heading} />
+          {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
+        </div>
+        <div className="flow">
+          {columns.filter(([, items]) => items.length).map(([title, items]) => (
+            <div key={title} data-reveal><h3 className="h3">{title}</h3><ul>{items.map((x) => <li key={x}>{x}</li>)}</ul></div>
+          ))}
         </div>
       </div>
     </section>

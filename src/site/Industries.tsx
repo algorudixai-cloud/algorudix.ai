@@ -8,7 +8,7 @@ export function Industries({ onBook }: { onBook: () => void }) {
   return (
     <section id="industries" className="section section--soft" aria-labelledby="industries-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <Rise id="industries-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
@@ -22,7 +22,7 @@ export function Industries({ onBook }: { onBook: () => void }) {
           ))}
           <li data-reveal className="inds__ask">
             <h3 className="h3">Something else?</h3>
-            <p>Tell us what your team repeats, whatever the business.</p>
+            <p>Tell us what your team repeats.</p>
             {s.cta_label && <button type="button" className="link" onClick={onBook}>{s.cta_label}</button>}
           </li>
         </ul>

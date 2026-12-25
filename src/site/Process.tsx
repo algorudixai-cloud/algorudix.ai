@@ -19,23 +19,24 @@ export function Process() {
   return (
     <section id="process" className="section section--navy" aria-labelledby="process-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <Rise id="process-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
         <div className="plan" data-ui>
           <div className="plan__weeks" aria-hidden="true">
-            <span className="plan__label">Week</span>
+            <span>Stage</span>
             <span className="plan__scale">{Array.from({ length: WEEKS }, (_, i) => <span key={i}>{i + 1}</span>)}<span className="plan__on">Ongoing</span></span>
+            <span>You get</span>
           </div>
           <ol ref={ref} className={on ? 'is-on' : ''}>
             {site.process_steps.map((st, i) => {
               const [a, b] = span(st.duration);
               return (
                 <li key={st.id} className="stage" style={{ ['--i' as string]: i } as CSSProperties}>
-                  <div className="stage__what"><h3 className="h3">{st.title}</h3><p>{st.summary}</p></div>
-                  <div className="stage__track"><span className="stage__bar" style={{ gridColumn: `${a} / ${b + 1}` }}><span className="sr-only">{st.duration}</span></span></div>
-                  <div className="stage__get"><p className="stage__when">{st.duration}</p>{st.deliverables.length > 0 && <p>{st.deliverables.join(', ')}</p>}</div>
+                  <div className="stage__what"><h3 className="h3">{st.title}</h3><p>{st.duration}</p></div>
+                  <div className="stage__track"><span className="stage__bar" style={{ gridColumn: `${a} / ${b + 1}` }}></span></div>
+                  <ul className="stage__get">{st.deliverables.map((d) => <li key={d}>{d}</li>)}</ul>
                 </li>
               );
             })}

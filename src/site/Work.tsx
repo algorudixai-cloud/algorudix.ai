@@ -10,7 +10,7 @@ export function Work({ onOpen }: { onOpen: (c: CaseStudy) => void }) {
   return (
     <section id="work" className="section" aria-labelledby="work-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <Rise id="work-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
@@ -20,9 +20,9 @@ export function Work({ onOpen }: { onOpen: (c: CaseStudy) => void }) {
               <CaseFigure c={c} />
               <div className="case__body">
                 <h3 id={`case-${c.id}`} className="h3">{c.title}</h3>
-                <p>{i === 0 ? c.description : c.tagline}</p>
+                <p>{c.tagline}</p>
                 {i === 0 && c.results.length > 0 && <ul className="dots">{c.results.map((r) => <li key={r}>{r}</li>)}</ul>}
-                {i > 0 && c.results[0] && <p className="case__result">{c.results[0]}</p>}
+                {i > 0 && <ul className="dots">{c.results.slice(0, 2).map((r) => <li key={r}>{r}</li>)}</ul>}
                 <div className="case__links">
                   <button type="button" className="link" aria-label={`Read how it was done: ${c.title}`} onClick={() => onOpen(c)}>Read how it was done</button>
                   {c.url && <a className="link" href={c.url} target="_blank" rel="noopener noreferrer">See it live</a>}

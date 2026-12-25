@@ -26,7 +26,7 @@ export function Tasks({ onAsk }: { onAsk: (taskName: string) => void }) {
   return (
     <section id="tasks" className="section section--soft" aria-labelledby="tasks-title">
       <div className="wrap">
-        <div className="cols head">
+        <div className="head">
           <Rise id="tasks-title" className="h2" text={s.heading} />
           {s.intro && <p className="lead" data-reveal>{s.intro}</p>}
         </div>
